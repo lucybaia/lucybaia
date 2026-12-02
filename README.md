@@ -1,5 +1,7 @@
 # Lucy Baia · @lucybaia
 
+<img src="https://github.com/lucybaia/lucybaia/blob/main/bannerdahora.png"  />
+
 **DevOps na prática: containers, pipelines e deploys confiáveis, do laboratório à produção.**
 
 ## Sobre mim
